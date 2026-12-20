@@ -1,0 +1,76 @@
+/* Nimbus IT - training site styles */
+:root{
+  --navy:#12355b; --navy-dark:#0c2542; --gold:#f2b134; --teal:#5fb3a1;
+  --paper:#f7f9fc; --ink:#1b2430; --line:#d5dfeb; --err:#b3261e; --ok:#14663f;
+  --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy)}
+h1,h2,h3{line-height:1.2;color:var(--navy-dark)}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 .6em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:20}
+.skip:focus{left:8px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
+  padding:10px 5%;background:var(--navy);color:#fff}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem}
+#nav{display:flex;gap:6px}
+#nav a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px}
+#nav a:hover{background:rgba(255,255,255,.14)}
+.menu-btn{display:none;background:transparent;color:#fff;border:2px solid #fff;border-radius:6px;padding:6px 14px;font-size:1rem;cursor:pointer}
+
+/* Layout helpers */
+section{padding:72px 5%}
+.hero,.about,.services,.contact{max-width:var(--max);margin:0 auto}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.btn{display:inline-block;background:var(--gold);color:var(--navy-dark);font-weight:700;border:0;border-radius:8px;
+  padding:12px 24px;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn:hover{background:#e0a022}
+
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.values{padding-left:1.1em}
+.values li{margin-bottom:.5em}
+
+.services h2{text-align:center}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.card img{margin-bottom:12px}
+.card h3{margin:0 0 .3em}
+.card p{margin:0}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.field{margin-bottom:16px}
+label{display:block;font-weight:600;margin-bottom:4px}
+input,textarea{width:100%;padding:10px 12px;font:inherit;border:1px solid #8a9bb0;border-radius:6px}
+input.invalid,textarea.invalid{border-color:var(--err);border-width:2px}
+.err{display:block;color:var(--err);font-size:.9rem;min-height:1.2em}
+.status{margin:14px 0 0;font-weight:600;color:var(--ok)}
+
+.site-footer{background:var(--navy-dark);color:#cfd9e6;text-align:center;padding:32px 5%}
+.site-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-bottom:12px}
+.site-footer a{color:#fff}
+.site-footer p{margin:4px 0;font-size:.92rem}
+
+/* Tablet */
+@media (max-width:900px){
+  .cards{grid-template-columns:1fr 1fr}
+}
+/* Mobile */
+@media (max-width:700px){
+  section{padding:48px 5%}
+  .menu-btn{display:block}
+  #nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy-dark);padding:10px 5%}
+  #nav.open{display:flex}
+  .hero,.about,.contact,.cards{grid-template-columns:1fr}
+  .hero img{order:-1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nimbus IT Services | Sample Training Website</title>
+  <meta name="description" content="Nimbus IT Services is a fictional small IT business created for training: web development, IT support and cloud setup.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a href="#home" class="logo"><img src="images/logo.svg" alt="" width="36" height="36"><span>Nimbus IT</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Reliable IT help for growing small businesses</h1>
+        <p>Websites, day-to-day IT support and cloud setup, explained in plain language. This is a fictional business for training.</p>
+        <a class="btn" href="#contact">Request a demo call</a>
+      </div>
+      <img src="images/hero.svg" alt="Illustration of a laptop showing website code" width="560" height="420">
+    </section>
+
+    <section id="about" class="about">
+      <img src="images/about.svg" alt="Illustration of three team members" width="480" height="340" loading="lazy">
+      <div>
+        <h2>About us</h2>
+        <p><strong>Sample content:</strong> Nimbus IT Services is an imaginary company used only for this intern project. The people and details on this page are not real.</p>
+        <ul class="values">
+          <li><strong>Clear answers.</strong> We explain technical terms simply.</li>
+          <li><strong>Small steps.</strong> We build, test and improve one part at a time.</li>
+          <li><strong>Safe by default.</strong> We never ask for passwords or keys.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <h2>Our services</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/service-web.svg" alt="Website icon" width="72" height="72" loading="lazy">
+          <h3>Website development</h3>
+          <p>Fast, responsive websites built with HTML, CSS and JavaScript.</p>
+        </article>
+        <article class="card">
+          <img src="images/service-support.svg" alt="Headset icon" width="72" height="72" loading="lazy">
+          <h3>IT support</h3>
+          <p>Help with computers, networks, email and everyday office tools.</p>
+        </article>
+        <article class="card">
+          <img src="images/service-cloud.svg" alt="Cloud icon" width="72" height="72" loading="lazy">
+          <h3>Cloud setup</h3>
+          <p>Backups, file sharing and hosting set up and explained step by step.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>Sample details, not real:</p>
+        <p>Email: hello@example.com<br>Phone: 000-000-0000<br>Address: 1 Sample Street, Sample City</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="off" aria-describedby="nameErr">
+          <span class="err" id="nameErr" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="off" aria-describedby="emailErr">
+          <span class="err" id="emailErr" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" aria-describedby="messageErr"></textarea>
+          <span class="err" id="messageErr" role="alert"></span>
+        </div>
+        <button class="btn" type="submit">Send demo message</button>
+        <p id="formStatus" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+    <p>Sample contact: hello@example.com | 000-000-0000</p>
+    <p>&copy; 2026 Nimbus IT Services. Sample content for training only.</p>
+  </footer>
+</body>
+</html>
